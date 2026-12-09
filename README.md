@@ -135,7 +135,7 @@ A full-stack e-commerce web application for premium hoodies built with React, No
 ## 📁 Project Structure
 
 ```
-HW01/
+blakv-hoodie-store/
 ├── 📁 src/                      # Frontend source code
 │   ├── 📁 components/           # Reusable UI components
 │   │   ├── 📁 common/           # Shared components
@@ -823,8 +823,8 @@ Cart auto-saves to localStorage via middleware.
 ### Clone Repository
 
 ```bash
-git clone https://github.com/AtheerAzaizeh/HW01.git
-cd HW01
+git clone https://github.com/AtheerAzaizeh/blakv-hoodie-store.git
+cd blakv-hoodie-store
 ```
 
 ### Install Dependencies
